@@ -1,0 +1,5 @@
+matplotlib<4,>=3.9
+pillow<12,>=11
+torch==2.11.0
+torchvision==0.26.0
+tqdm<5,>=4.67

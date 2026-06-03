@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: pre-disc
+Version: 0.1.0
+Requires-Python: <3.15,>=3.10
+Requires-Dist: matplotlib<4,>=3.9
+Requires-Dist: pillow<12,>=11
+Requires-Dist: torch==2.11.0
+Requires-Dist: torchvision==0.26.0
+Requires-Dist: tqdm<5,>=4.67
